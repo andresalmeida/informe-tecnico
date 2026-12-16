@@ -136,6 +136,12 @@ jobs:
         run: |
           python skills/informe-tecnico/scripts/build_report.py skills/informe-tecnico/assets/ejemplo-informe-cierre.json --output output/informe-cierre.pdf
           python skills/informe-tecnico/scripts/check_report.py output/informe-cierre.pdf
+      - name: Comprobar la muestra publicada de informe-gerencial
+        run: python skills/informe-tecnico/scripts/check_report.py docs/muestra-informe-gerencial.pdf
+      - name: Compilar y comprobar ejemplo de informe-gerencial
+        run: |
+          python skills/informe-tecnico/scripts/build_report.py skills/informe-tecnico/assets/ejemplo-informe-gerencial.json --output output/informe-gerencial.pdf
+          python skills/informe-tecnico/scripts/check_report.py output/informe-gerencial.pdf
       - name: Comprobar la muestra publicada de acta-baja
         run: python skills/informe-tecnico/scripts/check_report.py docs/muestra-acta-baja.pdf
       - name: Compilar y comprobar ejemplo de acta-baja

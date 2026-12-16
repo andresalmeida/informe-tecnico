@@ -159,6 +159,14 @@
    "c8a65c534f8d1f7ccf437b67c1fd09767099bdd1f190bc20f60e28d49d50bdbc"
   ]
  },
+ "ejemplo-informe-gerencial": {
+  "manifest": "8949d1b67546b68cca2e41043d6b22d0761c70e5a8d02bab2da7d3007f36bfaf",
+  "pages": 2,
+  "text": [
+   "4699114a77ee318269b85bfc418f5d8837465c6fcede378350942e4bda994bd2",
+   "f796495f56b1db4d16c1c063d7cb800e5bdf40899ceff792a2f9140052089eaf"
+  ]
+ },
  "ejemplo-notas-version": {
   "manifest": "763bee1751e409169e3d83e2b01dec906e45d52cc3513783d72a53b81e7f85a6",
   "pages": 3,

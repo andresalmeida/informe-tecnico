@@ -43,8 +43,13 @@ En este orden:
 | `plan-proyecto` | PPR |
 | `traspaso-operacion` | TRA |
 | `notas-version` | NOV |
+| `informe-gerencial` | el del informe técnico de origen más `G` |
 
 Cada tipo nuevo del catálogo añade aquí su código al incorporarse. Los ejemplos de riesgos, de propuesta, de especificación, de ficha, de evaluación de impacto, de solicitud, de plan, de traspaso y de notas ya usan `DEMO-RIE-01`, `DEMO-PRO-01`, `DEMO-ERS-01`, `DEMO-MOD-01`, `DEMO-EID-01`, `DEMO-SCM-01`, `DEMO-PPR-01`, `DEMO-TRA-01` y `DEMO-NOV-01`.
+
+## Variante para quien decide
+
+El `informe-gerencial` conserva el código del informe técnico que presenta y le añade una `G` (`ATL-INF-03G`). La `G` sirve a quien emite para distinguir las dos versiones y mantener el orden; el lector recibe el mismo informe en su versión corta. Cada uno lleva su propia versión y fecha.
 
 ## Entre documentos
 

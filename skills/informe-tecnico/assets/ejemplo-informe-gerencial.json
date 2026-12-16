@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "document": {
+    "kind": "informe-gerencial",
+    "code": "DEMO-DOC-001G",
+    "title": "Documentación técnica institucional",
+    "short_title": "Documentación técnica institucional",
+    "subtitle": "Versión para la decisión de la Dirección. Ejemplo ficticio.",
+    "notice": "Dirigido a: Marta Salas, Directora de Tecnología.\nElaborado por: Rafael Mena, Analista de Documentación.\nEntidad, personas, códigos, cifras y fechas ficticios.",
+    "date": "2026-10-28",
+    "version": "0.2",
+    "status": "Borrador de demostración"
+  },
+  "brand": {
+    "entity": "Entidad de demostración",
+    "unit": "Unidad de documentación técnica",
+    "accent": "#155D86"
+  },
+  "format": {
+    "profile": "institucional-apa"
+  },
+  "changes": [
+    {
+      "date": "2026-10-28",
+      "version": "0.2",
+      "summary": "Primera versión para la decisión de la Dirección. Presenta DEMO-DOC-001.",
+      "author": "Rafael Mena"
+    }
+  ],
+  "sections": [
+    {
+      "id": "resumen",
+      "title": "Resumen",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "La plantilla de documentación técnica produce informes con la identidad de la entidad y pasó 18 de 20 comprobaciones de calidad en la prueba piloto. Reduce de dos días a cuatro horas la preparación de un informe y deja una fuente editable por documento."
+        },
+        {
+          "type": "paragraph",
+          "text": "Se solicita a la Dirección autorizar el uso de la plantilla en los tres proyectos que inician en noviembre y asignar a una persona que la mantenga. El detalle consta en DEMO-DOC-001."
+        }
+      ]
+    },
+    {
+      "id": "hecho",
+      "title": "Qué se hizo",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Se definió el modelo del documento, se escribió la plantilla y se la probó con cinco informes reales de la unidad. {{ref:t-piloto}} compara el trabajo anterior con el piloto."
+        },
+        {
+          "type": "table",
+          "id": "t-piloto",
+          "title": "Trabajo anterior y resultado del piloto",
+          "headers": [
+            "Medida",
+            "Antes",
+            "Piloto"
+          ],
+          "widths": [
+            3.4,
+            1.8,
+            1.8
+          ],
+          "rows": [
+            [
+              "Tiempo de preparación de un informe",
+              "2 días",
+              "4 horas"
+            ],
+            [
+              "Informes con la identidad correcta de la entidad",
+              "3 de 5",
+              "5 de 5"
+            ],
+            [
+              "Comprobaciones de calidad aprobadas",
+              "No existían",
+              "18 de 20"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "estado",
+      "title": "Estado actual",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "{{ref:t-estado}} separa lo que está hecho de lo que falta."
+        },
+        {
+          "type": "table",
+          "id": "t-estado",
+          "title": "Estado de los componentes al 28/10/2026",
+          "headers": [
+            "Componente",
+            "Estado",
+            "Detalle"
+          ],
+          "widths": [
+            2.3,
+            1.0,
+            3.7
+          ],
+          "rows": [
+            [
+              "Modelo del documento",
+              "Hecho",
+              "Aprobado por la unidad."
+            ],
+            [
+              "Plantilla de informe",
+              "Hecho",
+              "Probada con cinco informes."
+            ],
+            [
+              "Comprobaciones de calidad",
+              "Parcial",
+              "18 de 20 aprobadas; dos dependen de la fuente tipográfica."
+            ],
+            [
+              "Manual de uso",
+              "No hecho",
+              "Se escribe tras corregir las dos comprobaciones."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "riesgos",
+      "title": "Riesgos y pendientes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "{{ref:t-riesgos}} reúne los riesgos de generalizar el uso y los pendientes con quien los resuelve."
+        },
+        {
+          "type": "table",
+          "id": "t-riesgos",
+          "title": "Riesgos y pendientes",
+          "headers": [
+            "Riesgo o pendiente",
+            "Mitigación o responsable"
+          ],
+          "widths": [
+            4.0,
+            3.0
+          ],
+          "rows": [
+            [
+              "Cada proyecto puede cambiar la plantilla por su cuenta y perder la coherencia",
+              "Una persona mantiene la plantilla y los cambios pasan por ella"
+            ],
+            [
+              "La fuente tipográfica institucional no tiene licencia de incrustación",
+              "Dirección de Tecnología confirma la licencia"
+            ],
+            [
+              "Dos comprobaciones de calidad siguen sin aprobarse",
+              "Unidad de documentación técnica"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "proximos",
+      "title": "Próximos pasos",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Autorizar el uso de la plantilla en los tres proyectos de noviembre.",
+            "Asignar a la persona que la mantiene.",
+            "Confirmar la licencia de la fuente tipográfica.",
+            "Corregir las dos comprobaciones y escribir el manual de uso."
+          ]
+        }
+      ]
+    }
+  ]
+}
