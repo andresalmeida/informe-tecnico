@@ -4,7 +4,7 @@ Esta guía es para quien mantiene o amplía la skill. Quien la usa para redactar
 
 ## Antes de empezar: ¿hace falta un tipo?
 
-Cada tipo cuesta una guía, un ejemplo, una muestra, pruebas, una fila de ruteo y un paso de CI, y cada cambio transversal del motor obliga a regenerar todas las muestras. El catálogo tiene 22 tipos y no crece sin un uso real que alguien pueda nombrar; descongelarlo lo decide quien mantiene el repositorio, y se pide en el pull request con ese uso concreto. Un documento ocasional se pide al agente con la skill y no necesita tipo propio. Antes de crear uno, comprobar que no solapa con uno existente (por ejemplo, el cronograma del alcance y los hitos del plan de proyecto) y que registra una decisión o un traspaso que otros documentos citan.
+Cada tipo cuesta una guía, un ejemplo, una muestra, pruebas, una fila de ruteo y un paso de CI, y cada cambio transversal del motor obliga a regenerar todas las muestras. El catálogo tiene 23 tipos y no crece sin un uso real que alguien pueda nombrar; descongelarlo lo decide quien mantiene el repositorio, y se pide en el pull request con ese uso concreto. Un documento ocasional se pide al agente con la skill y no necesita tipo propio. Antes de crear uno, comprobar que no solapa con uno existente (por ejemplo, el cronograma del alcance y los hitos del plan de proyecto) y que registra una decisión o un traspaso que otros documentos citan.
 
 ## Qué es un tipo
 

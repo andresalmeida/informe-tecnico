@@ -50,4 +50,6 @@ Inspección: 2026-10-28. Estas referencias orientan diseño y organización; no 
 
 27. **Notas de versión.** La estructura (versión y fecha, cambios por tipo, compatibilidad, problemas conocidos y estado de las pruebas) se fijó el 2026-11-14 para el catálogo, junto a la entrega y al traspaso. No se reproduce el texto de unas notas ajenas. El diseño, los textos y el ejemplo son propios y ficticios.
 
+28. **Informe gerencial.** Estructura fijada el 2026-12-16 para el catálogo: el informe técnico comprimido para quien decide, con resumen, lo hecho, estado, riesgos y pendientes, y próximos pasos, en máximo tres páginas. Usa la composición y la redacción de los demás tipos.
+
 El motor y las reglas del informe son nuevos; el scaffold HTML del esquema conserva la licencia y atribución indicada. Los PDF originales siguen fuera del paquete. Para una futura recreación de contenido, utilizar las copias suministradas por el usuario y citar sus apartados; este resumen no sustituye la evidencia de origen. No se han verificado las regulaciones mencionadas por esas fuentes históricas.
