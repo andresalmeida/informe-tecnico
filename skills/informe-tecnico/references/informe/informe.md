@@ -4,7 +4,7 @@ Elegir `document.kind: "informe"` (es el valor por omisión) para explicar un si
 
 **Leer:** [redaccion.md](redaccion.md), [estructura.md](estructura.md), [apa.md](apa.md), [contrato.md](../contrato.md) y [composicion.md](composicion.md); [procedimientos.md](procedimientos.md) si hay pasos.
 
-**Contenido:** antes de redactar, estructura base, formato del informe, procedimientos y avisos, fuente y evidencia, comprobar.
+**Contenido:** antes de redactar, estructura base, portada con dos entidades, formato del informe, procedimientos y avisos, fuente y evidencia, comprobar.
 
 ## Antes de redactar
 
@@ -15,6 +15,10 @@ Identificar audiencia, uso y clase documental: informe técnico de actividad o e
 ## Estructura base
 
 Para un informe nuevo, partir de `assets/plantilla-base.json`: introducción, objetivos, alcance, **4. Desarrollo técnico**, resultados y validación, conclusiones y recomendaciones, y referencias. El trabajo principal y sus subsecciones pertenecen al capítulo 4. Los preliminares no consumen números de capítulo. Adaptar esta base cuando el usuario o una estructura institucional requieran otro orden.
+
+## Portada con dos entidades
+
+Cuando el informe se hace junto con otra entidad, declararla en `brand.partner` con su `entity` y, si la hay, la ruta de su logo raster. La portada lleva a la entidad principal a la izquierda y a la asociada a la derecha, cada una con su logo; la cabecera, el pie, los colores y la tipografía siguen siendo de la principal, y la asociada no aparece en las demás páginas. Solo vale para el informe: los demás tipos lo rechazan. El esquema está en [raiz.md](../contrato/raiz.md#identidad-compartida).
 
 ## Formato del informe
 
