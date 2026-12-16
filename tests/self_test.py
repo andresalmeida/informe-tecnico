@@ -1775,6 +1775,9 @@ def main():
         from test_baja import run_checks as check_baja
         check_baja(example, root, checks, build, rejected_with)
 
+        from test_gerencial import run_checks as check_gerencial
+        check_gerencial(example, root, checks, build, rejected_with)
+
         from test_proceso import run_checks as check_proceso
         check_proceso(example, root, checks, build, rejected_with)
 

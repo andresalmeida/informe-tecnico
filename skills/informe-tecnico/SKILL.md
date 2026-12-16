@@ -37,6 +37,7 @@ Producir el documento que se pide. Ningún proyecto usa todo el catálogo. Ante 
 | `informe-cierre` | Balance interno de un proyecto | [informe-cierre.md](references/tipos/informe-cierre.md) | `ejemplo-informe-cierre.json` |
 | `acta-baja` | Retirada de un sistema, procedimiento o documentos, con autorización | [acta-baja.md](references/tipos/acta-baja.md) | `ejemplo-acta-baja.json` |
 | `ficha-modelo` | Acompañar un modelo estadístico o de aprendizaje automático | [ficha-modelo.md](references/tipos/ficha-modelo.md) | `ejemplo-ficha-modelo.json` |
+| `informe-gerencial` | El informe técnico para quien decide: qué se hizo, estado, riesgos y pendientes, y próximos pasos, en máximo 3 páginas | [informe-gerencial.md](references/tipos/informe-gerencial.md) | `ejemplo-informe-gerencial.json` |
 | `ficha-proceso` | Cómo trabaja un proceso de la entidad (SIPOC) | [ficha-proceso.md](references/tipos/ficha-proceso.md) | `ejemplo-ficha-proceso.json` |
 | dossier | El usuario pide un «dossier», «informe-dossier», «modo nasa dossier» o «flow NASA» | [dossier.md](references/tipos/dossier.md) | no usa el motor JSON |
 

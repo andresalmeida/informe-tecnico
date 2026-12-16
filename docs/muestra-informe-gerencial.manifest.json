@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "source": "ejemplo-informe-gerencial.json",
+  "source_sha256": "156dbe31775535c41bfaa91efb8357e0f00db0eb125bf022be494a0dbd0bcc52",
+  "pdf_sha256": "76b8af2495091b7892fc92dc1e685ee8610e91de136c4a47b5bd88989e9edbcb",
+  "assets": [],
+  "pages": 2,
+  "passes": 2,
+  "paper": "A4",
+  "document": {
+    "kind": "informe-gerencial",
+    "code": "DEMO-DOC-001G",
+    "title": "Documentación técnica institucional",
+    "short_title": "Documentación técnica institucional",
+    "subtitle": "Versión para la decisión de la Dirección. Ejemplo ficticio.",
+    "notice": "Dirigido a: Marta Salas, Directora de Tecnología.\nElaborado por: Rafael Mena, Analista de Documentación.\nEntidad, personas, códigos, cifras y fechas ficticios.",
+    "date": "2026-10-28",
+    "version": "0.2",
+    "status": "Borrador de demostración"
+  },
+  "format": {
+    "profile": "institucional-apa",
+    "body_size_pt": 11.0,
+    "line_spacing": 1.5,
+    "first_line_indent_mm": 12.7,
+    "paragraph_space_after_pt": 0.0,
+    "reference_indent_mm": 12.7,
+    "table_line_spacing": 1.0,
+    "justify": true
+  },
+  "entries": [
+    {
+      "id": "resumen",
+      "label": "1. Resumen",
+      "kind": "section",
+      "level": 0,
+      "page": 1
+    },
+    {
+      "id": "hecho",
+      "label": "2. Qué se hizo",
+      "kind": "section",
+      "level": 0,
+      "page": 1
+    },
+    {
+      "id": "t-piloto",
+      "label": "Tabla 1 Trabajo anterior y resultado del piloto",
+      "kind": "table",
+      "level": 0,
+      "page": 1
+    },
+    {
+      "id": "estado",
+      "label": "3. Estado actual",
+      "kind": "section",
+      "level": 0,
+      "page": 2
+    },
+    {
+      "id": "t-estado",
+      "label": "Tabla 2 Estado de los componentes al 28/10/2026",
+      "kind": "table",
+      "level": 0,
+      "page": 2
+    },
+    {
+      "id": "riesgos",
+      "label": "4. Riesgos y pendientes",
+      "kind": "section",
+      "level": 0,
+      "page": 2
+    },
+    {
+      "id": "t-riesgos",
+      "label": "Tabla 3 Riesgos y pendientes",
+      "kind": "table",
+      "level": 0,
+      "page": 2
+    },
+    {
+      "id": "proximos",
+      "label": "5. Próximos pasos",
+      "kind": "section",
+      "level": 0,
+      "page": 2
+    }
+  ],
+  "labels": {
+    "resumen": "1. Resumen",
+    "hecho": "2. Qué se hizo",
+    "t-piloto": "Tabla 1 Trabajo anterior y resultado del piloto",
+    "estado": "3. Estado actual",
+    "t-estado": "Tabla 2 Estado de los componentes al 28/10/2026",
+    "riesgos": "4. Riesgos y pendientes",
+    "t-riesgos": "Tabla 3 Riesgos y pendientes",
+    "proximos": "5. Próximos pasos"
+  },
+  "reference_labels": {
+    "resumen": "1. Resumen",
+    "hecho": "2. Qué se hizo",
+    "t-piloto": "Tabla 1",
+    "estado": "3. Estado actual",
+    "t-estado": "Tabla 2",
+    "riesgos": "4. Riesgos y pendientes",
+    "t-riesgos": "Tabla 3",
+    "proximos": "5. Próximos pasos"
+  }
+}

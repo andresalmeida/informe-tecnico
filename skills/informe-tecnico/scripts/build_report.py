@@ -40,6 +40,8 @@ KIND_RULES = {
     "ficha-proceso": {"form": True},
     "acta-baja": {"form": True},
     "informe-cierre": {"form": True},
+    # Informe técnico comprimido para quien decide: sin índices ni historial largo, y con tope de páginas.
+    "informe-gerencial": {"form": True, "max_pages": 3},
     "informe": {},
     "acta-entrega": {"form": True},
     "acta-reunion": {"form": True},
@@ -2128,6 +2130,11 @@ def compile_report(source, output):
                    table(["Versión", "Fecha", "Cambio y localizador", "Responsable"], dated, history_widths)]
         story = append_closing(story, closing, doc.width, doc.height, flexible=apa) if form else story + closing
     doc.multiBuild(story, maxPasses=10)
+    limit = rules.get("max_pages")
+    if limit and doc.page > limit:
+        output.unlink(missing_ok=True)
+        raise ValueError(f"{document_kind} ocupa {doc.page} páginas y el máximo es {limit}. Acortar el texto: "
+                         "no se reduce la letra ni se quitan los cuadros. El detalle va en el informe técnico.")
     assets = []
     asset_values = ([spec["brand"]["logo"]] if spec["brand"].get("logo") else [])
     asset_values += list(spec["brand"].get("fonts", {}).values())

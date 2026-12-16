@@ -4,7 +4,7 @@ Este archivo es para quien **modifica** el repositorio (una persona o un agente)
 
 ## Qué es
 
-`informe-tecnico` es una skill para agentes: redacta y compila en PDF documentos técnicos y de gestión de proyectos con la identidad de una entidad. Un agente lee `SKILL.md`, elige el tipo de documento (hay 22 y un dossier), escribe un JSON y el motor en Python (`reportlab`) lo convierte en PDF y lo comprueba. **Solo `skills/informe-tecnico/` se instala**; el resto del repositorio es para mantenerla.
+`informe-tecnico` es una skill para agentes: redacta y compila en PDF documentos técnicos y de gestión de proyectos con la identidad de una entidad. Un agente lee `SKILL.md`, elige el tipo de documento (hay 23 y un dossier), escribe un JSON y el motor en Python (`reportlab`) lo convierte en PDF y lo comprueba. **Solo `skills/informe-tecnico/` se instala**; el resto del repositorio es para mantenerla.
 
 ```text
 skills/informe-tecnico/
@@ -20,7 +20,7 @@ docs/             muestra-<tipo>.pdf y su manifiesto; nuevo-tipo.md
 ## Antes de tocar nada
 
 1. Leer [CONTRIBUTING.md](CONTRIBUTING.md): el flujo de ramas es gitflow.
-2. Si el cambio es un tipo de documento nuevo o cambia el esquema de uno, leer [docs/nuevo-tipo.md](docs/nuevo-tipo.md). El catálogo está congelado en 22 tipos: no se añaden sin un uso real que alguien pueda nombrar.
+2. Si el cambio es un tipo de documento nuevo o cambia el esquema de uno, leer [docs/nuevo-tipo.md](docs/nuevo-tipo.md). El catálogo está congelado en 23 tipos: no se añaden sin un uso real que alguien pueda nombrar.
 3. Preparar un entorno de Python fuera del repositorio:
 
 ```sh
@@ -61,7 +61,7 @@ Antes de abrir el pull request: `python tests/self_test.py` termina con `ok: tru
 
 - No se suben pruebas ni herramientas a `skills/informe-tecnico/`: lo que se instala es solo el motor.
 - No se cambia el comportamiento del motor sin la regresión que demuestre qué cambió y qué no.
-- El número de páginas de un ejemplo no es una meta. Si un cambio de composición lo altera, se actualizan la prueba y la guía; no se recorta contenido, ni se achica una figura o la letra, para conservarlo.
+- El número de páginas de un ejemplo no es una meta (salvo en el `informe-gerencial`, cuyo tope de 3 páginas es parte del tipo). Si un cambio de composición lo altera, se actualizan la prueba y la guía; no se recorta contenido, ni se achica una figura o la letra, para conservarlo.
 - No se reintroduce la mayúscula de título como valor por defecto, ni se copian o se citan formatos de otras entidades.
 - No se versiona nada fuera del árbol que describe este archivo: las referencias locales (`/*.pdf`, `output/`, `tmp/`) están en `.gitignore` y no se distribuyen.
 
