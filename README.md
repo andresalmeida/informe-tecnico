@@ -2,7 +2,7 @@
 
 Una skill para agentes (Claude Code, Codex, Cursor y otros) que redacta y compila en PDF documentos técnicos y de gestión de proyectos con la identidad de tu entidad: nombre, logo, colores y esquema de códigos. El agente lee `SKILL.md`, elige el tipo de documento, escribe una fuente JSON y un motor en Python la convierte en un PDF con cabecera, paginación, historial de cambios, índices y un comprobador.
 
-**Versión 0.8.5** · licencia MIT · Python 3.10 o posterior
+**Versión 0.8.6** · licencia MIT · Python 3.10 o posterior
 
 [![CI](https://github.com/andresalmeida/informe-tecnico/actions/workflows/validate.yml/badge.svg)](https://github.com/andresalmeida/informe-tecnico/actions/workflows/validate.yml)
 
@@ -62,6 +62,8 @@ La identidad se configura en el JSON:
 "brand": { "entity": "Estudio de Software Ejemplo", "unit": "Equipo de Proyectos",
            "accent": "#2F4B7C", "logo": "logo.png" }
 ```
+
+Un informe o manual hecho junto con otra entidad puede llevarla en la portada con `brand.partner` (su nombre y, si se quiere, su logo). La cabecera, el pie y los colores siguen siendo de la entidad principal. Ver el [contrato de identidad compartida](skills/informe-tecnico/references/contrato/raiz.md#identidad-compartida).
 
 Cada guía incorpora dos criterios de escritura: la pirámide de Minto (la conclusión primero) y la revisión de estilo de unicorntext (sin relleno). Para los esquemas, la skill colaboradora `diagram-design` los dibuja con los colores y la tipografía del documento.
 

@@ -3,7 +3,7 @@ name: informe-tecnico
 description: Redacta y compila en PDF documentos técnicos y de gestión de proyectos con la identidad de una entidad (nombre, logo, colores, código): informes, manuales, actas, factibilidad, propuestas, alcance, requisitos, pruebas, riesgos, cambios, traspasos, cierres, evaluaciones de impacto en datos y fichas de modelo y de proceso. Usar cuando se pida cualquiera de esos documentos, un informe o manual con formato institucional o criterios APA 7, o un acta de reunión en Word.
 license: MIT
 metadata:
-  version: "0.8.5"
+  version: "0.8.6"
 ---
 
 # Informe técnico institucional
@@ -53,7 +53,7 @@ Cada tipo lee su guía, [pendientes-y-estado.md](references/pendientes-y-estado.
 
 ## Reglas para todos los tipos
 
-- **Identidad.** Va en `brand` del JSON (`entity`, `unit`, `accent`, `logo`; ver [contrato/raiz.md](references/contrato/raiz.md)). Reutilizar logo, entidad, colores y metadatos que dé el usuario. Si faltan, usar una identidad neutral explícita y el estado Borrador. No inventar una entidad, un responsable, una fecha de aprobación ni un historial. Pedir solo los datos que bloqueen una entrega real. Separar la versión del documento, la del sistema descrito y la de esta skill.
+- **Identidad.** Va en `brand` del JSON (`entity`, `unit`, `accent`, `logo`; ver [contrato/raiz.md](references/contrato/raiz.md)). Para una portada de informe compartida, declarar la entidad asociada en `brand.partner`. Reutilizar logo, entidad, colores y metadatos que dé el usuario. Si faltan, usar una identidad neutral explícita y el estado Borrador. No inventar una entidad, un responsable, una fecha de aprobación ni un historial. Pedir solo los datos que bloqueen una entrega real. Separar la versión del documento, la del sistema descrito y la de esta skill.
 - **No inventar.** Ni firmas, ni aprobaciones, ni resultados de pruebas, ni cifras, ni nombres. Lo que falta se escribe con las palabras de [pendientes-y-estado.md](references/pendientes-y-estado.md). Los ejemplos son ficticios y no se reutilizan como hechos.
 - **Fuente editable.** El contenido, la identidad, la fecha efectiva y la revisión viven en un JSON. Secciones, tablas, figuras y casos llevan identificadores estables; se referencian con `{{ref:identificador}}`, sin números de página ni índices manuales. Un dato desconocido no equivale a cero. Un `changes` registra cambios reales (versión, fecha, resumen, responsable, objetos afectados); no se cambia la fecha por exportar.
 - **Revisar un documento que ya existe.** Una versión nueva conserva el código, sube `document.version` y añade una fila a `changes` con la fecha y los objetos afectados; la fila anterior no se toca. Se cita como «SRO-ALC-01, versión 0.2». No hace falta `document.lifecycle` salvo que conste la decisión de dejar la copia anterior fuera de uso. Antes de que quien contrata acepte una propuesta, un cambio es una versión nueva de ella; después de aceptada, es una solicitud de cambio. Una prueba que falla sobre lo ya acordado se corrige y se repite: no es un cambio ni una cotización nueva.
