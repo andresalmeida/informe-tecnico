@@ -63,7 +63,7 @@ La identidad se configura en el JSON:
            "accent": "#2F4B7C", "logo": "logo.png" }
 ```
 
-Los informes y manuales con portada compartida admiten `brand.partner` con el nombre de la entidad asociada y su logo opcional. Consulta el [contrato de identidad compartida](skills/informe-tecnico/references/contrato/raiz.md#identidad-compartida).
+Un informe o manual hecho junto con otra entidad puede llevarla en la portada con `brand.partner` (su nombre y, si se quiere, su logo). La cabecera, el pie y los colores siguen siendo de la entidad principal. Ver el [contrato de identidad compartida](skills/informe-tecnico/references/contrato/raiz.md#identidad-compartida).
 
 Cada guía incorpora dos criterios de escritura: la pirámide de Minto (la conclusión primero) y la revisión de estilo de unicorntext (sin relleno). Para los esquemas, la skill colaboradora `diagram-design` los dibuja con los colores y la tipografía del documento.
 
